@@ -61,6 +61,7 @@
     "node": ">=18.0.0"
   },
   "devDependencies": {
+    "@types/node": "^26.6.11",
     "esbuild": "^0.28.2",
     "typescript": "^5.4.0"
   }

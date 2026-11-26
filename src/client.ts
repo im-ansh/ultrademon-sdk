@@ -9,6 +9,8 @@ import type {
   UsageReport,
   FetchPageResult,
 } from './types';
+
+declare const process: any;
 import {
   UltrademonError,
   AuthenticationError,
